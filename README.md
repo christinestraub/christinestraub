@@ -90,8 +90,8 @@ Client-facing features for RMS(one), RiskLink and RiskBrowser (Java, TypeScript,
 
 ## 🏆 Selected Projects
 
-- 🏙️ [**Duxre**](https://duxre.com/) – built table-aware PDF parsing on Azure Document Intelligence for rent rolls and financial statements, inside a multi-agent RAG assistant with RAGAS evaluation gated in CI/CD (**Senior AI Engineer**).
-- 🗣️ [**Speechlab AI**](https://www.speechlab.ai/) – event-driven AWS speech infrastructure for speech-to-speech translation and synthetic dubbing; dubbing costs down up to 80%, turnaround from weeks to hours (**Senior Software Architect**).
+- 🕸️ **Memetica (Spruce)** – rebuilt the data pipeline behind a narrative and disinformation intelligence platform: ingestion, NLP preprocessing and crawl monitoring across 8+ fringe platforms in one Elasticsearch index, as primary contributor (~260 of ~375 commits); cut time to detect a broken crawler from days to the same day across 82 crawl targets (**Senior AI & Machine Learning Engineer**, freelance).
+- 🤖 **RIOS Intelligent Machines** – built the ML data platform behind industrial robot vision: distributed Celery/Redis pipelines, video-to-dataset ETL orchestrated with Metaflow on Kubernetes, ClearML and lakeFS dataset versioning, and a FiftyOne-to-YOLO11 training pipeline that prevents train/test leakage (**Senior Machine Learning Engineer**).
 
 ## 🔗 Find me
 
