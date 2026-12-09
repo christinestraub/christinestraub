@@ -90,11 +90,8 @@ Client-facing features for RMS(one), RiskLink and RiskBrowser (Java, TypeScript,
 
 ## 🏆 Selected Projects
 
-- 📄 [**Unstructured**](https://github.com/Unstructured-IO/unstructured) – rebuilt the hi_res PDF partitioning path and shipped image, table and link extraction through the library, API and SDK.
 - 🏙️ [**Duxre**](https://duxre.com/) – built table-aware PDF parsing on Azure Document Intelligence for rent rolls and financial statements, inside a multi-agent RAG assistant with RAGAS evaluation gated in CI/CD (**Senior AI Engineer**).
-- ✍️ [**Averi AI**](https://www.averi.ai/) – GenAI marketing copilot for automated content optimization and brand-aligned strategy generation (**Senior AI & Machine Learning Engineer**, freelance).
 - 🗣️ [**Speechlab AI**](https://www.speechlab.ai/) – event-driven AWS speech infrastructure for speech-to-speech translation and synthetic dubbing; dubbing costs down up to 80%, turnaround from weeks to hours (**Senior Software Architect**).
-- 🇺🇸 **MyRuck AI** – full-stack HR automation platform connecting veterans to benefits via RAG-driven government API integrations (**Senior AI & Machine Learning Engineer**, freelance).
 
 ## 🔗 Find me
 
