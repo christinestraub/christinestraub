@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  I build production machine learning for hard inputs (degraded scans, untrusted agent code, adversarial documents) and the evaluations that prove it works.
+  I build production machine learning for hard inputs and the evaluations that prove it works.
 </p>
 
 <p align="center">
@@ -33,7 +33,25 @@
 
 ---
 
+## 🔬 Engineering Focus
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <img src="focus-post-training.png" width="100%" alt="RL environments and evaluation: reward curve converging across training episodes" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="focus-computer-vision.png" width="100%" alt="Computer vision: detection frame with confidence-scored layout regions from the hi_res pipeline" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="focus-agent-systems.png" width="100%" alt="Multi-agentic systems: planner, search, tools, verify, and ship nodes with a retry loop" />
+    </td>
+  </tr>
+</table>
+
 ## 👋 About Me
+
+> I build **production ML systems** for hard inputs (degraded scans, untrusted agent code, adversarial documents) and ship the **evaluation and infrastructure layers** that make them hold up in the real world.
 
 I'm a Lead Machine Learning Engineer with 9+ years shipping production AI systems across document intelligence, defense, healthcare and enterprise software. My deepest specialty is Document AI: OCR, layout-aware parsing, vision-language models (VLMs), and LLM extraction pipelines that hold up in production. I also lead teams building RL environments and agent evaluations used by frontier AI labs.
 
@@ -88,10 +106,10 @@ Defense and healthcare AI: on-device OCR, language identification and English tr
 
 Client-facing features for RMS(one), RiskLink and RiskBrowser (Java, TypeScript, Python), enabling insurers to evaluate multi-billion-dollar portfolios with geospatial risk analysis.
 
-## 🏆 Selected Projects
+## 🏆 Key Projects & Impact
 
-- 🕸️ **Memetica (Spruce)** – rebuilt the data pipeline behind a narrative and disinformation intelligence platform: ingestion, NLP preprocessing and crawl monitoring across 8+ fringe platforms in one Elasticsearch index, as primary contributor (~260 of ~375 commits); cut time to detect a broken crawler from days to the same day across 82 crawl targets (**Senior AI & Machine Learning Engineer**, freelance).
-- 🤖 **RIOS Intelligent Machines** – built the ML data platform behind industrial robot vision: distributed Celery/Redis pipelines, video-to-dataset ETL orchestrated with Metaflow on Kubernetes, ClearML and lakeFS dataset versioning, and a FiftyOne-to-YOLO11 training pipeline that prevents train/test leakage (**Senior Machine Learning Engineer**).
+- 🕸️ **Memetica (Spruce)** – **Rebuilt** the data pipeline behind a narrative and disinformation intelligence platform: ingestion, NLP preprocessing and crawl monitoring across 8+ fringe platforms in one Elasticsearch index, as primary contributor (~260 of ~375 commits); cut time to detect a broken crawler from days to the same day across 82 crawl targets (**Senior AI & Machine Learning Engineer**, freelance).
+- 🤖 **RIOS Intelligent Machines** – **Built** the ML data platform behind industrial robot vision: distributed Celery/Redis pipelines, video-to-dataset ETL orchestrated with Metaflow on Kubernetes, ClearML and lakeFS dataset versioning, and a FiftyOne-to-YOLO11 training pipeline that prevents train/test leakage (**Senior Machine Learning Engineer**).
 
 ## 🔗 Find me
 
