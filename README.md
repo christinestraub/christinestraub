@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  I build production machine learning for hard inputs and the evaluations that prove it works.
+  I build document AI and LLM systems that hold up in production, and the evaluations that prove they work.
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@
 
 ## 👋 About Me
 
-> I build **production ML systems** for hard inputs (degraded scans, untrusted agent code, adversarial documents) and ship the **evaluation and infrastructure layers** that make them hold up in the real world.
+> I build **document AI and LLM systems** that hold up in production: OCR and extraction pipelines, RL environments, and the **evaluations that prove they work**.
 
 I'm a Lead Machine Learning Engineer with 9+ years shipping production AI systems across document intelligence, defense, healthcare and enterprise software. My deepest specialty is Document AI: OCR, layout-aware parsing, vision-language models (VLMs), and LLM extraction pipelines that hold up in production. I also lead teams building RL environments and agent evaluations used by frontier AI labs.
 
